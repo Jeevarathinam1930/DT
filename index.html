@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LoRa Mesh Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <canvas id="oceanCanvas" width="800" height="500"></canvas>
+        
+        <div class="controls">
+            <select id="emergencyType">
+                <option value="1">Engine Breakdown</option>
+                <option value="2">Fuel Depletion</option>
+                <option value="3">Sudden Cyclones</option>
+                <option value="4">Sinking SOS</option>
+                <option value="5">IMBL Crossing</option>
+                <option value="6">Lost at sea</option>
+                <option value="7">Physical injuries</option>
+                <option value="8">Venomous sea snakes</option>
+                <option value="9">Sudden illness</option>
+                <option value="10">Imminent collisions</option>
+                <option value="11">Man overboard in sea</option>
+                <option value="12">Unknown Emergency</option>
+            </select>
+            
+            <button id="btnSOS" class="primary">Trigger SOS</button>
+            <button id="btnCyclone">Simulate Cyclone</button>
+            <button id="btnSwell">Heavy Swell</button>
+            <button id="btnCurrents">Strong Currents</button>
+            <button id="btnReset">Reset Environment</button>
+        </div>
+        <div id="log">System Ready...</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
